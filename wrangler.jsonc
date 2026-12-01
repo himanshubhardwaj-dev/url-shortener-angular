@@ -1,5 +1,5 @@
 {
-  "name": "url-shortener-angular",
+  "name": "shortly",
   "compatibility_date": "2026-06-01",
   "assets": {
     "directory": "./dist/URLShortner.Angular/browser",
